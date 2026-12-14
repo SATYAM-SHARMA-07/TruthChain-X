@@ -1,0 +1,79 @@
+/* ===========================
+   LOGIN
+=========================== */
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top,
+      #1e3a8a,
+      var(--bg-primary));
+}
+
+.login-card {
+  width: 420px;
+  padding: 40px;
+  border-radius: var(--radius-xl);
+  background: var(--bg-card);
+  backdrop-filter: var(--glass);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-lg);
+  text-align: center;
+}
+
+.login-card h1 {
+  margin-bottom: 12px;
+}
+
+.login-card p {
+  margin-bottom: 30px;
+}
+
+/* ===========================
+   PAGE HEADER
+=========================== */
+
+.page-header {
+  margin-bottom: 35px;
+}
+
+.page-header h1 {
+  font-size: 34px;
+}
+
+.page-header p {
+  margin-top: 10px;
+  color: var(--text-muted);
+}
+
+/* ===========================
+   PAGE GRID
+=========================== */
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 20px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+}
+
+/* ===========================
+   SECTION
+=========================== */
+
+.section {
+  margin-top: 35px;
+}

@@ -1,0 +1,85 @@
+/* ===========================
+   TABLET
+=========================== */
+
+@media (max-width: 992px) {
+
+  .dashboard-layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .navbar {
+    padding: 0 20px;
+  }
+
+  .dashboard-content {
+    padding: 25px;
+  }
+
+  .grid-4,
+  .grid-3 {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media (max-width:768px){
+
+  .navbar{
+      flex-direction:column;
+      height:auto;
+      gap:16px;
+      padding:18px;
+  }
+
+  .navbar-right{
+      flex-wrap:wrap;
+      justify-content:center;
+  }
+
+  .dashboard-content{
+      padding:18px;
+  }
+
+  .grid-2,
+  .grid-3,
+  .grid-4{
+      grid-template-columns:1fr;
+  }
+
+  .login-card{
+      width:90%;
+      padding:28px;
+  }
+
+}
+
+/* ===========================
+   SMALL MOBILE
+=========================== */
+
+@media(max-width:480px){
+
+  .sidebar{
+      padding:18px;
+  }
+
+  .page-header h1{
+      font-size:28px;
+  }
+
+  .btn{
+      width:100%;
+  }
+
+}
